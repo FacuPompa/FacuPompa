@@ -52,7 +52,6 @@ Me apasiona construir experiencias digitales útiles, responsivas y claras <br> 
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://custom-icon-badges.demolab.com/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure">
   <img src="https://custom-icon-badges.demolab.com/badge/Oracle_SQLcl-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQLcl">
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux">
   <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora">
   <img src="https://img.shields.io/badge/Warp-01A4FF?style=for-the-badge&logo=warp&logoColor=white" alt="Warp">
   <img src="https://custom-icon-badges.demolab.com/badge/Codex-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="Codex">
