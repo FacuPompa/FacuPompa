@@ -57,13 +57,6 @@ Me apasiona construir experiencias digitales útiles, responsivas y claras <br> 
   <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode">
 </span>
 
-<h4>Productividad y Gestión</h4>
-
-<span>
-  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian">
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
-</span>
-
 
 ## Contactá conmigo
 
